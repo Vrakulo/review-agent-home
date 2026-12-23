@@ -1,0 +1,16 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agents": {
+    "reviewer": {
+      "description": "Vrakulo Review Agent Home",
+      "mode": "primary",
+      "permissions": [
+        { "action": "skill", "resource": "code-review-and-quality", "effect": "allow" },
+        { "action": "skill", "resource": "code-simplification", "effect": "allow" },
+        { "action": "skill", "resource": "deprecation-and-migration", "effect": "allow" },
+        { "action": "skill", "resource": "security-audit", "effect": "allow" },
+        { "action": "edit", "resource": "*", "effect": "ask" }
+      ]
+    }
+  }
+}
